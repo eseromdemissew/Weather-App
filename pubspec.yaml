@@ -1,0 +1,23 @@
+name: weather_app
+description: "A premium, fully functional Flutter weather application."
+publish_to: 'none'
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/main_weather.png
+    - assets/images/icon_now.png
+    - assets/images/icon_5pm.png
+    - assets/images/icon_6pm.png
+    - assets/images/icon_7pm.png
