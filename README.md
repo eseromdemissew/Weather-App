@@ -80,8 +80,11 @@ screenshot.png
 ## 👨‍💻 Developer Information
 
 **Full Name:** Eserom Demissew
+
 **CTC Number:** CTC-7346-26
+
 **Classroom Number:** R-003
+
 **Program:** INSA Cyber Talent
 
 ## 💡 Project Purpose
